@@ -1,1 +1,1 @@
-Welcome to the Senior-Project wiki!
+Smart disposal machines that automatically enable waste disposal.
