@@ -25,4 +25,6 @@ We didn't stop here, but I proceeded with the aim of automatically discharging g
 http://www.newsprime.co.kr/news/article/?no=569352 쓰레기 범람하는 여의도 한강공원, 팔 갇어붙인 '한강 홍반장'은..
 https://www.inews24.com/view/1469039   상춘객 붐비는 한강공원, 쓰레기도 가득
 
-
+5. Info
+Department of Software, University of Gachon.
+ByeongYoon Mun
